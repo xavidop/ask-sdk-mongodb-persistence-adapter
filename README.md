@@ -29,7 +29,7 @@ npm install --save ask-sdk-mongodb-persistence-adapter
 
 You can find all the documentation [here](https://ask-sdk-mongodb-persistence-adapter.netlify.app/).
 
-How to create a instance of `MongoDBPersistenceAdapter` and `PartitionKeyGenerator`:
+How to create an instance of `MongoDBPersistenceAdapter` and `PartitionKeyGenerator`:
 
 1. Passing the MongoDB URL connection as a parameter: 
 
