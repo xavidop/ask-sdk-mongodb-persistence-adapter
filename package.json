@@ -3,6 +3,9 @@
   "version": "1.0.4",
   "description": "MongoDB based implementation package of PersistenceAdapter interface for Node.js",
   "type": "module",
+  "engines": {
+    "node": ">=22.24.0"
+  },
   "main": "lib/cjs/index.js",
   "module": "./lib/esm/index.mjs",
   "types": "./lib/types/index.d.ts",
